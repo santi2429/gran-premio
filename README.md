@@ -12,3 +12,6 @@ Juego personal de carreras, sin relación con la Fórmula 1 ni con sus equipos.
 - Relieve: Terrain Tiles de Mapzen y sus fuentes (SRTM, EU-DEM, 3DEP, GMTED2010, ETOPO1).
 - Trazados: f1-circuits, licencia MIT, (c) Tomislav Bacinger.
 - Desnivel de las pistas: calculado a partir de datos de TracingInsights, licencia Apache 2.0.
+- Árboles de los circuitos sin foto aérea: High Resolution Canopy Height Maps, de Meta y World Resources Institute, CC BY 4.0.
+- Suelo de Interlagos (`datos/mapa-19.bin`): derivado de la ortofoto 2020 de GeoSampa, Prefeitura de São Paulo, CC BY-SA 4.0. Se comparte con la misma licencia.
+- Suelo de Ciudad de México: derivado de las ortofotos del INEGI, según sus Términos de Libre Uso.
